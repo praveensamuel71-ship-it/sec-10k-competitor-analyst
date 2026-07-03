@@ -1,0 +1,9 @@
+# SEC data layer + UI (always needed)
+requests>=2.31.0
+streamlit>=1.38.0
+
+# Model backends — you only need the one(s) you actually use:
+google-genai>=0.8.0    # for provider "gemini"
+anthropic>=0.69.0      # for provider "claude"
+openai>=1.40.0         # for providers "groq" and "ollama"
+# Ollama itself is a separate app: install from https://ollama.com

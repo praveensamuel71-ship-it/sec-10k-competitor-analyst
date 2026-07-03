@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(claude-api)",
+      "Skill(claude-api:*)",
+      "Bash(pip3 install *)",
+      "Bash(python3 edgar.py MSFT)",
+      "Bash(python3 -c ' *)",
+      "Bash(python3 -c \"import ast; ast.parse\\(open\\('agent.py'\\).read\\(\\)\\); import agent; print\\('agent.py OK, retry logic in place'\\)\")"
+    ]
+  }
+}
